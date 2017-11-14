@@ -117,10 +117,4 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="Your application description page." xml:space="preserve">
-    <value>Votre page de description de l'application .</value>
-  </data>
-  <data name="Your contact page." xml:space="preserve">
-    <value>Votre page de contact .</value>
-  </data>
 </root>
