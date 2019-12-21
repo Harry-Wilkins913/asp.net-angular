@@ -21,7 +21,7 @@ namespace AspNetCoreSpa.Application.Behaviours
         {
             var name = typeof(TRequest).Name;
 
-            _logger.LogInformation("Northwind Request: {Name} {@UserId} {@Request}", 
+            _logger.LogInformation("AspNetCoreSpa Request: {Name} {@UserId} {@Request}", 
                 name, _currentUserService.UserId, request);
 
             return Task.CompletedTask;
